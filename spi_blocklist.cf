@@ -1,4 +1,4 @@
-# Creation date: 2026.10.10
+# Creation date: 2026.12.02
 # https://strefapi.com
 #
 # Domains form spamtrap for spamassasin
@@ -6,6 +6,7 @@
 blocklist_from *@*.astrakhan.ru
 blocklist_from *@*.circle.so
 blocklist_from *@*.clubhoteldiana.com
+blocklist_from *@*.coderao.com
 blocklist_from *@*.designspromotion.com
 blocklist_from *@*.edu.ec
 blocklist_from *@*.ehra.de
@@ -54,6 +55,7 @@ blocklist_from *@100years.co.kr
 blocklist_from *@10milion.pl
 blocklist_from *@123oferty.pl
 blocklist_from *@163.com
+blocklist_from *@1bucksite.me
 blocklist_from *@217software.com
 blocklist_from *@24promo.pl
 blocklist_from *@24windykacja-gi.pl
@@ -101,6 +103,7 @@ blocklist_from *@adm.clubhoteldiana.com
 blocklist_from *@adma22.pl
 blocklist_from *@admailing.net
 blocklist_from *@admarketing.pl
+blocklist_from *@adplus.pl
 blocklist_from *@adsmaniac.pl
 blocklist_from *@adstorm24.pl
 blocklist_from *@advancedigitalweb.com
@@ -111,6 +114,7 @@ blocklist_from *@afficenter.pl
 blocklist_from *@aft.waw.pl
 blocklist_from *@agelectronic.pl
 blocklist_from *@agencja-evada.pl
+blocklist_from *@agencja24h.pl
 blocklist_from *@agencjait.com
 blocklist_from *@agencjait.uk
 blocklist_from *@agencjanamedal.pl
@@ -256,6 +260,7 @@ blocklist_from *@bankowe-obrotowe.com.pl
 blocklist_from *@barbara.ovh
 blocklist_from *@bardadineevents.pl
 blocklist_from *@bark.com
+blocklist_from *@barzycki.net.pl
 blocklist_from *@basalamat.com
 blocklist_from *@baselinkers.pl
 blocklist_from *@basretion.eu
@@ -263,6 +268,7 @@ blocklist_from *@baza-dot.pl
 blocklist_from *@baza-emailingowa.pl
 blocklist_from *@baza-mailingowa.pl
 blocklist_from *@bazad.pl
+blocklist_from *@bazadevelopers.com
 blocklist_from *@bazistore.gb.net
 blocklist_from *@bazybizpl.pl
 blocklist_from *@bcb.bf
@@ -323,6 +329,7 @@ blocklist_from *@bizmio.pl
 blocklist_from *@biznator.pl
 blocklist_from *@bizneka.pl
 blocklist_from *@biznes-bezdlugow.pl
+blocklist_from *@biznesmarzen.pl
 blocklist_from *@biznesowe-okazje.pl
 blocklist_from *@biznesowe-wizytowki.pl
 blocklist_from *@biznesoweokazje.pl
@@ -363,6 +370,7 @@ blocklist_from *@bluesearch.pl
 blocklist_from *@bluestar2008.com
 blocklist_from *@bluetenraum.at
 blocklist_from *@bluza.waw.pl
+blocklist_from *@bluzydopracy.pl
 blocklist_from *@bn.by
 blocklist_from *@bnbaapp.org
 blocklist_from *@bnvs.cn
@@ -427,6 +435,7 @@ blocklist_from *@capitalivo.com
 blocklist_from *@carnoch.pl
 blocklist_from *@caroseria.com.pl
 blocklist_from *@case-pack.com.pl
+blocklist_from *@cashora.pl
 blocklist_from *@catalystplaza.pl
 blocklist_from *@cdec.com.ph
 blocklist_from *@centrodeleiloes.pt
@@ -447,6 +456,7 @@ blocklist_from *@chezhanns.fr
 blocklist_from *@chfjustice.pl
 blocklist_from *@chiangkham.ac.th
 blocklist_from *@chickenpudding.shop
+blocklist_from *@china-contractor.com
 blocklist_from *@chinanetsolution.net
 blocklist_from *@chsa.org
 blocklist_from *@chzto74.ru
@@ -485,6 +495,7 @@ blocklist_from *@cocor.ro
 blocklist_from *@cocorspahotel.ro
 blocklist_from *@codeboxtv.com
 blocklist_from *@codepro.info
+blocklist_from *@coderao.com
 blocklist_from *@codivi.pl
 blocklist_from *@coglux.pl
 blocklist_from *@colinstolil.bond
@@ -662,6 +673,7 @@ blocklist_from *@do-weryfikacji.eu
 blocklist_from *@dobradzierzawa.com.pl
 blocklist_from *@dobradzierzawa.pl
 blocklist_from *@dobre-sxo.pl
+blocklist_from *@dobrzepostawieni.pl
 blocklist_from *@dobrzewindykujemy.pl
 blocklist_from *@docomo.ne.jp
 blocklist_from *@dodajogloszenie.info
@@ -690,6 +702,7 @@ blocklist_from *@dr-schilling.at
 blocklist_from *@draftoffice.pl
 blocklist_from *@drammen.pl
 blocklist_from *@drapfile.com
+blocklist_from *@drclancycavnar.com
 blocklist_from *@drip.teammicro.com
 blocklist_from *@dritconsults.com
 blocklist_from *@drogie-zdrowie.pl
@@ -1120,6 +1133,7 @@ blocklist_from *@infinite.co.th
 blocklist_from *@infinity-advice.pl
 blocklist_from *@infinityadvisors.com.pl
 blocklist_from *@infinityadvisors.pl
+blocklist_from *@infinitycleaning.pl
 blocklist_from *@info-send.pl
 blocklist_from *@info.crossmail.net.pl
 blocklist_from *@info.lightmail.net.pl
@@ -1178,6 +1192,7 @@ blocklist_from *@iprawno-finansowe.pl
 blocklist_from *@ipskbcb.pl
 blocklist_from *@isend.rwire.in
 blocklist_from *@isms.org.pl
+blocklist_from *@ispgateway.de
 blocklist_from *@iszkoleniabiznesowe.pl
 blocklist_from *@it-ac.online
 blocklist_from *@it-kreis.de
@@ -1305,6 +1320,7 @@ blocklist_from *@kampaniadlaciebie.pl
 blocklist_from *@kampaniewsocialmediach.pl
 blocklist_from *@kancelaria-ai.pl
 blocklist_from *@kancelaria-prawna24.eu
+blocklist_from *@kar-gos.pl
 blocklist_from *@karlsttad.com
 blocklist_from *@karodrukarnia.pl
 blocklist_from *@kartki-czachorowski.pl
@@ -1340,6 +1356,7 @@ blocklist_from *@klub1.kacikklubowicza.pl
 blocklist_from *@klub3.kacikklubowicza.pl
 blocklist_from *@kobietaibiznes.com
 blocklist_from *@kobylin.co.pl
+blocklist_from *@kompletdigital.pl
 blocklist_from *@komunikacja-jakosc.eu
 blocklist_from *@konceptowalni.pl
 blocklist_from *@konferencja-elektroniczny-obieg-dok.net.pl
@@ -1488,6 +1505,7 @@ blocklist_from *@malina-wasowska.pl
 blocklist_from *@malingen.pl
 blocklist_from *@mandoria.pl
 blocklist_from *@mandrillapp.com
+blocklist_from *@manufakturadlaagencji.pl
 blocklist_from *@maoun.pl
 blocklist_from *@mar-im.com
 blocklist_from *@marbiz.pl
@@ -1501,6 +1519,7 @@ blocklist_from *@marketing-sembiotic.net.pl
 blocklist_from *@marketing.emaillabs.net.pl
 blocklist_from *@marketingbeznudy.pl
 blocklist_from *@marketingcrate.biz
+blocklist_from *@marketingdynamiczny.pl
 blocklist_from *@marketingfirmowy.com.pl
 blocklist_from *@marketingirozwoj.pl
 blocklist_from *@marketingowo24.pl
@@ -1590,6 +1609,7 @@ blocklist_from *@mlsend2.com
 blocklist_from *@mma-fames.pl
 blocklist_from *@mncio-tm.org.cn
 blocklist_from *@mobilemonkeydigital.com
+blocklist_from *@mocfirmy.pl
 blocklist_from *@mockalendarzy.pl
 blocklist_from *@mocne-strony.pl
 blocklist_from *@moda2023.pl
@@ -1744,6 +1764,7 @@ blocklist_from *@oferte-sprawdz.com.pl
 blocklist_from *@ofet-tech.com
 blocklist_from *@officebizmarket.com
 blocklist_from *@officeconnection.pl
+blocklist_from *@offisecure.com
 blocklist_from *@ofis-centr.com.ua
 blocklist_from *@oleoscuba.com
 blocklist_from *@olgapierchal.nazwa.pl
@@ -1762,6 +1783,7 @@ blocklist_from *@opiniaonline.pl
 blocklist_from *@opinie-google.online
 blocklist_from *@opinie-net.pl
 blocklist_from *@opinieotowarach.pl
+blocklist_from *@opiniokreator.pl
 blocklist_from *@opten.eu
 blocklist_from *@optifirm.pl
 blocklist_from *@optimalbizsphere.pl
@@ -1933,6 +1955,7 @@ blocklist_from *@pousner.pl
 blocklist_from *@powerbloom.com.hk
 blocklist_from *@powerpromo.pl
 blocklist_from *@powerpromo24.pl
+blocklist_from *@pozycjaprofesja.pl
 blocklist_from *@pozycjonowaniewgoogle.com.pl
 blocklist_from *@pozycjownik.pl
 blocklist_from *@pozytywnydzien.pl
@@ -2044,6 +2067,7 @@ blocklist_from *@recenzjekonsumenckie.pl
 blocklist_from *@redakcje24.pl
 blocklist_from *@redcross.gm
 blocklist_from *@reflectiv.com
+blocklist_from *@regular.pl
 blocklist_from *@rejestrbiznesowy.pl
 blocklist_from *@rejetv.co.pl
 blocklist_from *@renet.ru
@@ -2076,6 +2100,7 @@ blocklist_from *@roszczenia-finansowe.pl
 blocklist_from *@royalclipping.com
 blocklist_from *@rozwijajfirmewinternecie.pl
 blocklist_from *@rozwoj-firmy.eu
+blocklist_from *@rsend.coderao.com
 blocklist_from *@rsgsv.net
 blocklist_from *@rublgood.com
 blocklist_from *@ruokolahtio.digital
@@ -2153,12 +2178,15 @@ blocklist_from *@sendgrid.net
 blocklist_from *@sensen.com.pl
 blocklist_from *@seo-leads.pl
 blocklist_from *@seo-sem-leads.info
+blocklist_from *@seo247.pl
 blocklist_from *@seobezryzyka.pl
 blocklist_from *@seoindia.today
+blocklist_from *@seoklinika.pl
 blocklist_from *@seoodbyczka.com
 blocklist_from *@seoorbit.pl
 blocklist_from *@seopioneer.pl
 blocklist_from *@seotica.pl
+blocklist_from *@seotrener.pl
 blocklist_from *@seowizards.pl
 blocklist_from *@sercedlamarty.pl
 blocklist_from *@sereneconsultings.com
@@ -2219,6 +2247,7 @@ blocklist_from *@smallclimb.pl
 blocklist_from *@smartbizadvisor.pl
 blocklist_from *@smartnewbank.pl
 blocklist_from *@smartuvc.pl
+blocklist_from *@smtp-out-hp3.livemail.co.uk
 blocklist_from *@smyczepremium.pl
 blocklist_from *@smykiewicz.pl
 blocklist_from *@sniply.pl
@@ -2254,6 +2283,7 @@ blocklist_from *@speckable.pl
 blocklist_from *@spincyclesizzle.com
 blocklist_from *@sportsfirst.biz
 blocklist_from *@sprawdzfirme.online
+blocklist_from *@sprytna-agencja.pl
 blocklist_from *@sprzedamkoszty.com
 blocklist_from *@sprzetppoz.pl
 blocklist_from *@srodki-windykacja.pl
@@ -2290,6 +2320,7 @@ blocklist_from *@strabosec.pl
 blocklist_from *@strandassociates.be
 blocklist_from *@strategie-b2b.com.pl
 blocklist_from *@strategie-b2b.pl
+blocklist_from *@strategivo.pl
 blocklist_from *@strategyconsultpro.pl
 blocklist_from *@stratovo.pl
 blocklist_from *@stratx.pl
@@ -2301,6 +2332,7 @@ blocklist_from *@strona10.pl
 blocklist_from *@stroneczkafirmy.pl
 blocklist_from *@strony-24h.pl
 blocklist_from *@studio-on.pl
+blocklist_from *@studioblurry.com
 blocklist_from *@studioclickhouse.com.bd
 blocklist_from *@studiodn.pl
 blocklist_from *@studiodock.eu
@@ -2320,6 +2352,8 @@ blocklist_from *@suplement-diety.pl
 blocklist_from *@sweet-garden.pl
 blocklist_from *@swiatowy.co.pl
 blocklist_from *@swietne-strony.pl
+blocklist_from *@swietnygust.pl
+blocklist_from *@swietymikolajdlaseniora.pl
 blocklist_from *@swiftboxtr.pl
 blocklist_from *@swiftfirmsolutions.com
 blocklist_from *@swiftloop.pl
@@ -2357,6 +2391,7 @@ blocklist_from *@szkoleniowiec.co.pl
 blocklist_from *@szlachetnapomoc.pl
 blocklist_from *@szpakulski.online
 blocklist_from *@szybkie-tlumaczenia.pl
+blocklist_from *@szymonmierzwa.pl
 blocklist_from *@t-post.email
 blocklist_from *@t-smart.pl
 blocklist_from *@tagroup.on.gp
@@ -2380,6 +2415,7 @@ blocklist_from *@techto.com.pl
 blocklist_from *@techworker.pl
 blocklist_from *@teczka.co.pl
 blocklist_from *@teejanequipment.com
+blocklist_from *@telefonica.net
 blocklist_from *@telmed24.com
 blocklist_from *@telneco.com
 blocklist_from *@tembo.eu
@@ -2460,6 +2496,7 @@ blocklist_from *@trypartnerwise.pro
 blocklist_from *@ttg.com.pl
 blocklist_from *@tuokazja24.pl
 blocklist_from *@tuprodukt.pl
+blocklist_from *@turboreviews.me
 blocklist_from *@turdin.pl
 blocklist_from *@tusale.gives
 blocklist_from *@tvsistemas.tv
@@ -2631,6 +2668,7 @@ blocklist_from *@win.jambyl.su
 blocklist_from *@windykacja-ai.pl
 blocklist_from *@windykacja-naleznosci.pl
 blocklist_from *@windykacjafaktur.com.pl
+blocklist_from *@windykacjapfw.pl
 blocklist_from *@windykacjaprzezinternet.pl
 blocklist_from *@windykaja24.pl
 blocklist_from *@windykator-ai.pl
@@ -2643,6 +2681,7 @@ blocklist_from *@wintop-exp.com
 blocklist_from *@winwinbiz.pl
 blocklist_from *@wisemove.pl
 blocklist_from *@witryna-na-miare.pl
+blocklist_from *@witryniarnia.pl
 blocklist_from *@witryny-internetowe.pl
 blocklist_from *@wizcolormedia.pl
 blocklist_from *@wizytowkaone.pl
@@ -2664,6 +2703,7 @@ blocklist_from *@worlds-connected.co
 blocklist_from *@worliey.com
 blocklist_from *@wowexpert.pl
 blocklist_from *@wowmaniac.pl
+blocklist_from *@wowmarka.pl
 blocklist_from *@wowmedia.pl
 blocklist_from *@wrzesien-bez-vatu.pl
 blocklist_from *@wsmb.eu
@@ -2677,6 +2717,7 @@ blocklist_from *@wspolpracab2b.com.pl
 blocklist_from *@wspomagamfirmy.pl
 blocklist_from *@www-seo.pl
 blocklist_from *@wybierzrozwoj.pl
+blocklist_from *@wygrywamy.org
 blocklist_from *@wyjazdoweseminaria.pl
 blocklist_from *@wyjazdydlafirm.com.pl
 blocklist_from *@wykawaizami.pl
@@ -2739,6 +2780,7 @@ blocklist_from *@zbudujwizerunek.pl
 blocklist_from *@zdobadz-fanow.pl
 blocklist_from *@zeinmedical.com
 blocklist_from *@zephyrus.com.pl
+blocklist_from *@zerdegroup.kz
 blocklist_from *@zglos-sprawe.pl
 blocklist_from *@zgo.de
 blocklist_from *@zhihanlot.com
@@ -2767,6 +2809,7 @@ blocklist_from *@zyjemimowszystko.pl
 blocklist_from *@zysk.com.pl
 blocklist_from *@zyski-wow.pl
 
+blocklist_from jakran987@outlook.com
 blocklist_from aakash_singh45@hotmail.com
 blocklist_from aaron26431795@outlook.com
 blocklist_from ac.darek@onet.pl
@@ -2859,9 +2902,12 @@ blocklist_from gabriela-wiecz@onet.pl
 blocklist_from gaspard.martin@live.fr
 blocklist_from gedeon20011@gmail.com
 blocklist_from georjohns57@gmail.com
+blocklist_from gilbertjohnson3126@gmail.com
+blocklist_from gioelwebsites@gmail.com
 blocklist_from guyanahc504@mx.poczta.onet.pl
 blocklist_from happysocksstorekrk@gmail.com
 blocklist_from hassan080muhammad080@gmail.com
+blocklist_from hazelsmith.digitalmarketing@outlook.com
 blocklist_from heikekrupke@gmail.com
 blocklist_from hennadige1992@gmail.com
 blocklist_from icunniorar1977@op.pl
@@ -2875,8 +2921,8 @@ blocklist_from irazawatson@gmail.com
 blocklist_from iris.fabre@live.fr
 blocklist_from irjahelen@hotmail.com
 blocklist_from j.szczepanski@iphils.uj.edu.pl
-blocklist_from Jakran987@outlook.com
 blocklist_from jeanne.martinez@live.fr
+blocklist_from jedrzejkrupka@gmail.com
 blocklist_from jeeinehil@gmail.com
 blocklist_from jeffersonthompson703701@gmail.com
 blocklist_from jessicabrian983@gmail.com
@@ -2931,6 +2977,7 @@ blocklist_from lunaharperh8@gmail.com
 blocklist_from lunaharperh9@gmail.com
 blocklist_from luzainarpita0@gmail.com
 blocklist_from m.klukowski@onet.pl
+blocklist_from madhuridesigner.124@outlook.com
 blocklist_from maggio.hidetoured@gmail.com
 blocklist_from mahe.caron@live.fr
 blocklist_from mamadoudiame79@gmail.com
@@ -2942,8 +2989,10 @@ blocklist_from manuelfrancospende005@gmail.com
 blocklist_from marcellaelliott44@gmail.com
 blocklist_from mariano8898tvillagmez@hotmail.com
 blocklist_from marius.guillot@live.fr
+blocklist_from mariusz.kowalski.opinie@gmail.com
 blocklist_from marrektabelapharma-263@mail.com
 blocklist_from martapolinaph4@gmail.com
+blocklist_from martinthomas.21@aol.com
 blocklist_from maseczkidlaciebie@gmail.com
 blocklist_from maxteckgroups@gmail.com
 blocklist_from mb9042807@gmail.com
@@ -2975,6 +3024,7 @@ blocklist_from raf_ryc7@o2.pl
 blocklist_from rafal_ryc5@op.pl
 blocklist_from ramanetidjani85@gmail.com
 blocklist_from rawretouching935@gmail.com
+blocklist_from raymond7c6zpatelmidjk7fi@outlook.com
 blocklist_from reflection.lighting@gmail.com
 blocklist_from retoucher.samantha@gmail.com
 blocklist_from rounak.photonretouch@gmail.com
@@ -2996,6 +3046,7 @@ blocklist_from stronywww@dpoczta.pl
 blocklist_from surnit9041@gmail.com
 blocklist_from susandavydov99@gmail.com
 blocklist_from sussydonatus04@gmail.com
+blocklist_from szymanowsky.yt@gmail.com
 blocklist_from tharunikavemireddy@gmail.com
 blocklist_from thirdeyepictureproductions@gmail.com
 blocklist_from tiffanyliu118@gmail.com
@@ -3005,6 +3056,7 @@ blocklist_from top-manufacturer71@hotmail.com
 blocklist_from top-manufacturer84@hotmail.com
 blocklist_from ubezpieczeniaplaskota@gmail.com
 blocklist_from ukpathedits@gmail.com
+blocklist_from vshgz3456@gmail.com
 blocklist_from vw@gerber-steel.com
 blocklist_from westfieldvano@gmail.com
 blocklist_from wojciecht1982@gmail.com
